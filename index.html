@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tea house project</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdn.lineicons.com/5.0/lineicons.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    table,
+    thead,
+    tbody,
+    tr,
+    td {
+      border: 2px solid green;
+      padding: 8px;
+    }
+  </style>
+  <body class="manrope" id="body">
+    <main id="main-container" class="w-[80dvw] pt-3rem my-[3rem] mx-auto">
+      <section class="banner flex gap-[2rem] w-full">
+        <div class="banner-text flex-1/2 justify-between items-center">
+          <h1 class="font-xl font-extrabold">
+            It's good tea time at The Tea House
+          </h1>
+          <p class="leading-[1.7rem] dark-3 my-[2dvh]">
+            Tea and Botanical Solutions Supplier Give Optimum Satisfaction
+            <br />
+            To Your Taste Buds.
+          </p>
+          <button type="button" id="orange-btn" class="orange-btn my-[2dvh]">
+            Explore More <i class="lni lni-arrow-angular-top-right"></i>
+          </button>
+        </div>
+        <div class="banner-img flex-1/2 relative">
+          <img
+            src="./tea-house-resources/images/banner.png"
+            alt="banner-image"
+            class="w-full"
+          />
+          <img
+            src="./tea-house-resources/images/Screenshot 2025-08-17 213655.png"
+            alt="rating"
+            class="absolute bottom-[50px] left-[30px]"
+          />
+        </div>
+      </section>
+      <input
+        type="checkbox"
+        name="toggle"
+        id="toggle"
+        class="my-[3dvh] mx-[0.5rem]"
+      />
+      <label for="toggle">Check this for transition</label>
+
+      <section id="comment-box" class="my-5dvh mx-auto">
+        <p class="comments">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sint
+          architecto labore provident necessitatibus? Fuga ratione soluta
+          blanditiis esse iure earum?
+        </p>
+        <p class="comments">
+          At autem incidunt voluptatibus ratione ex accusantium, eos ipsam
+          consequatur tempora dolores ab rem aut illum eum earum fugit placeat.
+        </p>
+        <p class="comments">
+          Autem hic sunt nihil doloribus placeat animi, eius impedit rem
+          accusamus minus ut quas dolor, nobis ab consequatur, dignissimos
+          veritatis.
+        </p>
+      </section>
+      <textarea
+        name="comment-text"
+        id="comment-text-area"
+        cols="60"
+        rows="5"
+        class="border-2 border-green-500 focus:border-green-300 rounded-[10px] outline-none px-1 resize-none font-mono font-semibold"
+        placeholder="write your comment here..."
+      ></textarea>
+      <br />
+      <button type="submit" id="submit-btn" class="orange-btn">Submit</button>
+
+      <section id="items-section" class="w-max mx-auto">
+        <ol id="ordered-list" class="list-decimal">
+          <li class="items">item1</li>
+          <li class="items">item2</li>
+          <li class="items">item3</li>
+          <li class="items">item4</li>
+          <li class="items">item5</li>
+          <li class="items">item6</li>
+          <li class="items">item7</li>
+          <li class="items">item8</li>
+        </ol>
+      </section>
+
+      <button
+        type="button"
+        id="create-btn"
+        class="orange-btn block mx-auto mt-[2dvh]"
+      >
+        Create new element
+      </button>
+
+      <div id="theme-changer" class="my-[5dvh] w-max mx-auto">
+        <span
+          class="button w-[100px] inline-block cursor-pointer mx-[0.5rem] rounded h-[100px] border-none bg-blue-300"
+          id="bg-blue-300"
+        ></span>
+        <span
+          class="button w-[100px] inline-block cursor-pointer mx-[0.5rem] rounded h-[100px] border-none bg-gray-500"
+          id="bg-gray-500"
+        >
+        </span>
+        <span
+          class="button w-[100px] inline-block cursor-pointer mx-[0.5rem] rounded h-[100px] border-none bg-green-300"
+          id="bg-green-300"
+        ></span>
+        <span
+          class="button w-[100px] inline-block cursor-pointer mx-[0.5rem] rounded h-[100px] border-none bg-yellow-200"
+          id="bg-yellow-200"
+        ></span>
+      </div>
+      <section
+        id="bmi-section"
+        class="flex justify-between gap-[5dvw] items-center"
+      >
+        <form id="bmi-calculator">
+          <h3 class="manrope font-m font-bold my-[3dvh]">
+            Input your height and wieght info to know your BMI
+          </h3>
+          <label for="height" class="block font-bold italic"
+            >Height (in CM):</label
+          >
+          <input
+            type="number"
+            id="height"
+            class="input-box border-green-500 border-2 rounded-[5px] focus:outline-0 linear-green block"
+          />
+          <label for="weight" class="block font-bold italic"
+            >Weight (in KG):</label
+          >
+          <input
+            type="number"
+            id="weight"
+            class="input-box border-green-500 border-2 rounded-[5px] focus:outline-0 linear-green block"
+          />
+
+          <button type="button" id="calc-btn" class="orange-btn">
+            Calculate
+          </button>
+
+          <div id="warning" class="italic font-semibold"></div>
+          <div id="result-block" class="font-bold text-green-600 my-5"></div>
+          <div id="feedback" class="italic font-semibold"></div>
+        </form>
+
+        <table class="">
+          <thead class="font-bold">
+            <tr>
+              <td>BMI catagorie</td>
+              <td>Reference Range (KG/M <sup>2</sup>)</td>
+            </tr>
+          </thead>
+          <tbody class="font-semibold italic">
+            <tr>
+              <td>UnderWeight</td>
+              <td>&lt; 18.5</td>
+            </tr>
+            <tr>
+              <td>Normal Weight</td>
+              <td>18.5 - 24.9</td>
+            </tr>
+            <tr>
+              <td>OverWeight</td>
+              <td>25 - 29.9</td>
+            </tr>
+            <tr>
+              <td>Obesity</td>
+              <td>> 30</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="digital-clock" class="flex flex-col items-center my-[4dvh]">
+        <h3 class="manrope font-m font-bold my-[2dvh]">LOCAL TIME</h3>
+        <div
+          id="time-block"
+          class="linear-green w-fit h-auto px-[20px] py-[15px] font-l font-bold rounded-[10px] font-mono"
+        ></div>
+      </section>
+
+      <!-- number guessing game -->
+
+      <section
+        id="game-section"
+        class="flex flex-col justify-center items-center"
+      >
+        <h3 class="manrope font-m font-bold my-[2dvh] mb-5">
+          A Game Number Guessing Game: Try Your Luck-
+        </h3>
+        <label for="height" class="block font-bold italic"
+          >Input a number between 50 - 100:</label
+        >
+
+        <input
+          type="input"
+          id="guess"
+          class="input-box border-green-500 border-2 rounded-[5px] focus:outline-0 linear-green"
+        />
+
+        <button type="button" id="num-match-btn" class="orange-btn mb-5">
+          Submit
+        </button>
+
+        <div
+          id="previousGuessList"
+          class="font-semibold italic text-yellow-600"
+        ></div>
+        <div id="remainingGuesses" class="font-semibold text-cyan-600"></div>
+        <div
+          id="bingo"
+          class="font-semibold linear-green rounded p-[10px] w-max text-red-600"
+        ></div>
+      </section>
+    </main>
+  </body>
+  <script src="logic.js"></script>
+</html>
